@@ -1,0 +1,21 @@
+# Виртуальное окружение
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Временные файлы Jupyter Notebook
+.ipynb_checkpoints/
+
+# Спутниковые снимки и веса модели
+data/
+*.tif
+*.pt
+*.npz
+
+# Настройки VS Code
+.vscode/
+
+# Переменные окружения
+.env
